@@ -1,6 +1,6 @@
 ﻿using OpenQA.Selenium.Chrome;
 
-namespace SeleniumTest;
+namespace BrowserTests.SeleniumTests;
 
 public abstract class ChromeBaseTestSetup
 {

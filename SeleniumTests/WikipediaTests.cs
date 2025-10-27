@@ -1,7 +1,7 @@
 ﻿using OpenQA.Selenium;
 using OpenQA.Selenium.Support.UI;
 
-namespace SeleniumTest;
+namespace BrowserTests.SeleniumTests;
 
 public class WikipediaTests : ChromeBaseTestSetup
 {
